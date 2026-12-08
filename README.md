@@ -28,6 +28,19 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 
 My M.Sc. thesis work at Boğaziçi University. A pipeline that links entity mentions in biomedical text to standard vocabularies using BERT embeddings, DBSCAN clustering and string similarity. Related publication *Symptom normalization using unsupervised learning and text similarity*, Kavak & Özgür, BioCreative VIII.
 
+### Data Science Case Studies
+
+Take home case studies from data science and AI interview processes. Every one of these solutions passed its case study round. Each repository has the full notebook and a detailed write up of the problem, the approach, the results and what I would do next.
+
+| Company | Case | Area | What it covers |
+|---|---|---|---|
+| **mama health** | **[LLM extraction from patient interviews](https://github.com/berkekavak/PatientInterviewExtraction)** | GenAI | Structured, auditable data from messy transcripts with Pydantic schemas, a golden set evaluation and a comparison across models |
+| **Bolt** | **[Ride hailing demand prediction](https://github.com/berkekavak/RideHailingPrediction)** | AI | Demand regions with KMeans, hourly demand forecasting and a driver recommendation script |
+| **Dream Games** | **[Mobile game analytics](https://github.com/berkekavak/MobileGameAnalytics)** | Data and AI | KPIs in BigQuery SQL, A/B test evaluation and 30 day purchase prediction |
+| **Dataiku** | **[US Census income prediction](https://github.com/berkekavak/CensusIncomePrediction)** | AI | Imbalanced classification with XGBoost, SMOTE and SHAP, plus the stakeholder presentation |
+| **CHECK24** | **[Sales probability of a loan request](https://github.com/berkekavak/LoanSalesProbability)** | AI | Interpretable logistic regression against LightGBM on a time ordered split |
+| **Alpas** | **[Entity name resolution](https://github.com/berkekavak/EntityNameResolution)** | AI | Fuzzy matching of company names with character trigrams and TF IDF, without hand written rules |
+
 ### What I build
 
 <p>
