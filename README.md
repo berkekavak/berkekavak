@@ -8,14 +8,17 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
   <a href="https://berkekavak.com"><img src="https://img.shields.io/badge/berkekavak.com-2b2170?style=for-the-badge" alt="berkekavak.com"></a>
 </p>
 
-### Experience
+### Clients I have worked with
 
-| | Company | Role |
-|---|---|---|
-| **2023 – now** | **BeeBI Consulting GmbH** · Berlin | Senior Data Scientist, AI Services |
-| **2018 – 2023** | **TAZI AI** · Istanbul | Data Scientist, then AI Solutions Manager |
-
-Projects led or built for clients in insurance, finance, healthcare, consumer goods and sports.
+| Client | What I built |
+|---|---|
+| **adidas** | Product-lifecycle data pipelines on the Databricks Lakehouse with MLflow and Power BI reporting |
+| **ESN** and **More Nutrition** | Supply planning and automation for The Quality Group brands, plus Databricks ETL feeding dashboards |
+| **PEMCO Insurance** | Sales forecasting, customer retention and cross-sell models, end to end |
+| **Davies** | Claims fraud detection and payment-audit models deployed into the claims process |
+| **İş Yatırım** | Customer churn prediction |
+| **Sompo Seguros Brasil** | Auto-insurance micro-segmentation for pricing and product decisions |
+| **Philips** | MRI component fault prediction as technical lead on an EU research project |
 
 ### Research
 
