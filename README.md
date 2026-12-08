@@ -12,8 +12,7 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 
 | Client | Area | Case |
 |---|---|---|
-| **adidas** | Data | Product-lifecycle data platform and reporting |
-| **adidas** | GenAI | Image attribute prediction |
+| **adidas** | Data and GenAI | Product-lifecycle data platform and reporting, image attribute prediction |
 | **ESN** and **More Nutrition** | Data and AI | Supply planning and automation |
 | **PEMCO Insurance** | AI | Sales forecasting, customer retention and cross-sell |
 | **Davies** | AI | Claims fraud detection and payment audit |
