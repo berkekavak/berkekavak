@@ -10,15 +10,17 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 
 ### Clients I have worked with
 
-| Client | What I built |
-|---|---|
-| **adidas** | Product-lifecycle data pipelines on the Databricks Lakehouse with MLflow and Power BI reporting |
-| **ESN** and **More Nutrition** | Supply planning and automation for The Quality Group brands, plus Databricks ETL feeding dashboards |
-| **PEMCO Insurance** | Sales forecasting, customer retention and cross-sell models, end to end |
-| **Davies** | Claims fraud detection and payment-audit models deployed into the claims process |
-| **İş Yatırım** | Customer churn prediction |
-| **Sompo Seguros Brasil** | Auto-insurance micro-segmentation for pricing and product decisions |
-| **Philips** | MRI component fault prediction as technical lead on an EU research project |
+| Client | Area | Case |
+|---|---|---|
+| **adidas** | Data | Product-lifecycle data platform and reporting |
+| **ESN** and **More Nutrition** | Data and AI | Supply planning and automation |
+| **PEMCO Insurance** | AI | Sales forecasting, customer retention and cross-sell |
+| **Davies** | AI | Claims fraud detection and payment audit |
+| **İş Yatırım** | AI | Customer churn prediction |
+| **Sompo Seguros Brasil** | AI | Customer segmentation for pricing |
+| **Philips** | AI | Predictive maintenance for MRI systems |
+| Maritime platform startup, under NDA | GenAI | Agentic RAG chatbot, built end to end |
+| Client under NDA | GenAI | Semantic search with hybrid retrieval and reranking |
 
 ### Research
 
