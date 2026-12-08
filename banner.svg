@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Berke Kavak. AI agents and RAG systems that reach production and stay there.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.6" stop-color="#161a3d"/>
+      <stop offset="1" stop-color="#2b2170"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <g stroke="#8ab4ff" stroke-opacity="0.3" stroke-width="1.5" fill="none">
+    <path d="M850 76 L945 128 L1050 84 L1128 156 L1022 206 L945 128 M1022 206 L892 220 L850 76 M1050 84 L1022 206"/>
+  </g>
+  <g fill="#0b1020" stroke="url(#accent)" stroke-width="2.5">
+    <circle cx="850" cy="76" r="8"/>
+    <circle cx="1050" cy="84" r="8"/>
+    <circle cx="1128" cy="156" r="8"/>
+    <circle cx="1022" cy="206" r="8"/>
+    <circle cx="892" cy="220" r="8"/>
+  </g>
+  <circle cx="945" cy="128" r="13" fill="url(#accent)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="98" font-size="15" font-weight="600" letter-spacing="3" fill="#7dd3fc">AI ENGINEER · BERLIN</text>
+    <text x="61" y="164" font-size="58" font-weight="700" fill="#ffffff">Berke Kavak</text>
+    <text x="64" y="208" font-size="21" fill="#c7d2fe">AI agents and RAG systems that reach production and stay there.</text>
+  </g>
+  <rect x="64" y="230" width="72" height="4" rx="2" fill="url(#accent)"/>
+</svg>
