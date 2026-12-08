@@ -18,7 +18,7 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 | **Davies** | AI | Claims fraud detection and payment audit |
 | **İş Yatırım** | AI | Customer churn prediction |
 | **Sompo Seguros Brasil** | AI | Customer segmentation for pricing |
-| **Philips** | AI | Predictive maintenance for MRI systems |
+| **Philips** | AI | Two EU research projects, both successfully completed, on MRI systems and medicine cabinets. Technical lead for MRI component fault prediction |
 | Maritime platform startup, under NDA | GenAI | Agentic RAG chatbot, built end to end |
 | Client under NDA | GenAI | Semantic search with hybrid retrieval and reranking |
 
