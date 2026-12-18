@@ -26,11 +26,17 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 | Maritime platform startup, under NDA | GenAI | Agentic RAG chatbot, built end to end |
 | Client under NDA | GenAI | Semantic search with hybrid retrieval and reranking |
 
+### Open source
+
+**[Local AI Video Studio](https://github.com/berkekavak/local-ai-video-studio)**
+
+A free, fully local AI video studio. It generates video with sound on your own GPU, with no subscription, no cloud and no API keys. Built on ComfyUI, runs on 16 GB VRAM.
+
 ### Research
 
 **[BioNEN · Biomedical Named Entity Normalization](https://github.com/boun-tabi/BioNEN)**
 
-My M.Sc. thesis work at Boğaziçi University. A pipeline that links entity mentions in biomedical text to standard vocabularies using BERT embeddings, DBSCAN clustering and string similarity. Related publication *Symptom normalization using unsupervised learning and text similarity*, Kavak & Özgür, BioCreative VIII.
+My M.Sc. thesis at Boğaziçi University, in biomedical natural language processing. It deals with matching the many ways medical terms are written in free text to standard medical vocabularies. Related publication: *Symptom normalization using unsupervised learning and text similarity*, Kavak & Özgür, BioCreative VIII.
 
 ### Data Science Case Studies
 
