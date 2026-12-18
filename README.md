@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Berke Kavak. AI agents and RAG systems that reach production and stay there.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+    <img src="./banner.svg" width="100%" alt="Berke Kavak. AI agents, RAG systems and ML since 2018.">
+  </picture>
 </p>
 
 I build **AI agents and RAG systems** that reach production and stay there. Based in Berlin, shipping production ML and GenAI since 2018 for teams across the EU and US.
