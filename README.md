@@ -6,6 +6,7 @@ I build **AI agents and RAG systems** that reach production and stay there. Base
 
 <p>
   <a href="https://berkekavak.com"><img src="https://img.shields.io/badge/berkekavak.com-2b2170?style=for-the-badge" alt="berkekavak.com"></a>
+  <img src="https://komarev.com/ghpvc/?username=berkekavak&label=Profile%20views&color=2b2170&style=for-the-badge" alt="Profile views">
 </p>
 
 ### Clients I have worked with
